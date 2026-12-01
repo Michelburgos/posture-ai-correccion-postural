@@ -165,9 +165,6 @@ Python · PyTorch · Ultralytics YOLO11-pose · scikit-learn · OpenCV · pandas
 
 ## Autores
 
-- Michel Burgos
-- Juan David Daza
+- Michel Dahiana Burgos Santos
+- Juan David Daza Rivera 
 
-## Licencia
-
-Código bajo licencia MIT (ajústala si prefieren otra). El dataset tiene su propia licencia en la fuente original.
